@@ -1,0 +1,52 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Rasa generated artifacts and model binaries
+rasa/models/
+rasa/.rasa/
+rasa/results/
+*.tar.gz
+
+# JavaScript dependencies and generated builds
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+
+# Local databases, logs, and development artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+.docker/
+
+# Editor and OS-specific files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary benchmark outputs
+benchmarks/local_runs/
